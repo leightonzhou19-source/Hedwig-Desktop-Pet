@@ -6,7 +6,7 @@
 
 项目作者的正式发布渠道：[Evian Zhou · Hedwig-Desktop-Pet](https://github.com/leightonzhou19-source/Hedwig-Desktop-Pet)。此处的“Official build”仅指本独立桌宠项目的作者发布版本，不代表原作官方版本。
 
-**V9.8.4 测试版**  |  macOS / Windows
+**Windows V9.8.5 / Mac V9.8.4** | macOS / Windows
 
 > **仅供个人非商业使用，拒绝商用。**
 >
@@ -15,7 +15,7 @@
 ## 下载
 
 - macOS 12+（Intel / Apple Silicon）：[Hedwig-Mac-V9.8.4.zip](https://github.com/leightonzhou19-source/Hedwig-Desktop-Pet/releases/download/v9.8.4/Hedwig-Mac-V9.8.4.zip)
-- Windows 10 / 11 x64：[Hedwig-Windows-V9.8.4.zip](https://github.com/leightonzhou19-source/Hedwig-Desktop-Pet/releases/download/v9.8.4/Hedwig-Windows-V9.8.4.zip)
+- Windows 10 / 11 x64：[Hedwig-Windows-V9.8.5.zip](https://github.com/leightonzhou19-source/Hedwig-Desktop-Pet/releases)
 
 [V9.8.4 发布页](https://github.com/leightonzhou19-source/Hedwig-Desktop-Pet/releases/tag/v9.8.4) · [历史版本 / 回退](../../releases) · [安装包 SHA-256 校验](SHA256SUMS-V9.8.4.txt)。请完整解压后启动，Windows 需要 Microsoft Edge WebView2 运行时。Mac 是本地临时签名测试包，未经 Apple 公证，Windows 未签名。请保留系统安全检查。
 
@@ -36,4 +36,4 @@
 
 [完整中文使用指南](Hedwig-V9.8.4-完整使用指南.md)
 
-自动化测试已通过，V9.8.4 尚未完成 Mac / Windows 桌面真机验收。Windows 文件搬运及两端输入框识别存在兼容性限制。遇到问题可以通过 Issues 反馈系统版本和复现步骤，请勿提交个人隐私信息。
+自动化测试已通过；Windows V9.8.5 与 Mac V9.8.4 尚未完成桌面真机验收。Windows 文件搬运及两端输入框识别存在兼容性限制。遇到问题可以通过 Issues 反馈系统版本和复现步骤，请勿提交个人隐私信息。
