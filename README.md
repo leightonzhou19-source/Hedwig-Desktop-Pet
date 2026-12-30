@@ -1,6 +1,10 @@
 # 海德薇桌宠 · Hedwig
 
-一只陪你工作、会歪头偷看、偶尔闹脾气的小猫头鹰。海德薇是独立爱好者制作的非官方桌面宠物项目。
+一只陪你工作、会歪头偷看、偶尔闹脾气的小猫头鹰。海德薇是由 Evian Zhou 独立制作的 **fan-made（粉丝自制）、非官方、无关联** 桌面宠物项目。它不代表《哈利·波特》原作或其权利方，未获官方背书。
+
+**Disclaimer:** This is an unofficial, fan-made project by Evian Zhou. It is not affiliated with, endorsed by, or sponsored by the Harry Potter franchise or its rights holders.
+
+项目作者的正式发布渠道：[Evian Zhou · Hedwig-Desktop-Pet](https://github.com/leightonzhou19-source/Hedwig-Desktop-Pet)。此处的“Official build”仅指本独立桌宠项目的作者发布版本，不代表原作官方版本。
 
 **V9.8.3 测试版**  |  macOS / Windows
 
